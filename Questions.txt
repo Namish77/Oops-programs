@@ -1,0 +1,13 @@
+WAP to demonstrate inline function for basic arithmetic operations.
+WAP to demonstrate default arguments using simple interest calculation.
+WAP to demonstrate function overloading for area, sum, and volume calculations.
+WAP to demonstrate static data member and static member function.
+WAP to demonstrate default, parameterized, copy, and overloaded constructors.
+WAP to demonstrate dynamic initialization using constructors.
+WAP to demonstrate operator overloading for +, -, ++, ==, and << operators.
+WAP to demonstrate single, multiple, multilevel, hierarchical, and hybrid inheritance.
+WAP to demonstrate function overriding and runtime polymorphism.
+WAP to demonstrate virtual functions and abstract classes using Shape example.
+WAP to demonstrate containership using real-life classes (Car–Engine).
+WAP to develop a Currency Converter using menu-driven approach.
+WAP to design a Bank Management System using OOP concepts.
